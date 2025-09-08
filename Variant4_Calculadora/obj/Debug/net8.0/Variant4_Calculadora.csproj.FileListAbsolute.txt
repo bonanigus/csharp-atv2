@@ -1,0 +1,15 @@
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\bin\Debug\net8.0\Variant4_Calculadora.exe
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\bin\Debug\net8.0\Variant4_Calculadora.deps.json
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\bin\Debug\net8.0\Variant4_Calculadora.runtimeconfig.json
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\bin\Debug\net8.0\Variant4_Calculadora.dll
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\bin\Debug\net8.0\Variant4_Calculadora.pdb
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.sourcelink.json
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.dll
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\refint\Variant4_Calculadora.dll
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.pdb
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\Variant4_Calculadora.genruntimeconfig.cache
+C:\Users\labsfiap\source\repos\Variant4_Calculadora\Variant4_Calculadora\obj\Debug\net8.0\ref\Variant4_Calculadora.dll
